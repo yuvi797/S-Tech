@@ -107,8 +107,8 @@ const Contact: React.FC = () => {
                 ></iframe>
               </div>
               <p className="mt-4 text-sm text-gray-600 text-center">
-                Easily accessible location near May Flower School, Ashiana Digha
-                Road
+                Near May Flower School, Ashiana Digha Road, Patna
+                <a className="block py-3 font-semibold text-blue-700 underline" href="https://maps.google.com/maps?cid=6706456661996806696" target="_blank" rel="noopener noreferrer">Open S-Tech Interior in Google Maps</a>
               </p>
             </div>
           </div>
