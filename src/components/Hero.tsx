@@ -170,7 +170,7 @@ const Hero: React.FC = () => {
                   src="/image.png"
                   alt="Modern living room interior"
                   className="rounded-2xl w-full h-auto object-cover"
-                  loading="eager"
+                  loading="eager" fetchPriority="high"
                 />
                 <motion.div
                   className="absolute inset-0 bg-gradient-to-t from-blue-600/20 to-transparent opacity-0 hover:opacity-100 transition-opacity duration-300"
@@ -343,31 +343,24 @@ const Hero: React.FC = () => {
                 whileHover={{ scale: 1.05 }}
               >
                 <Sparkles className="w-4 h-4" />
-                <span className="text-sm font-semibold">#1 Interior Design in Patna</span>
+                <span className="text-sm font-semibold">S-Tech Interior · Ashiana Digha Road</span>
               </motion.div>
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 leading-[1.1]">
-                Premium Interior
-                <span className="text-blue-600 block mt-1">Design Products</span>
+                uPVC Windows
+                <span className="text-blue-600 block mt-1">&amp; Doors</span>
                 <span className="text-2xl sm:text-3xl lg:text-4xl text-gray-700 block mt-2 font-medium">
                   in Patna, Bihar
                 </span>
               </h1>
             </motion.header>
 
-            {/* Conditional Rendering: Video on Mobile, Text on Desktop */}
-            {isMobile ? (
-              <MobileVideo />
-            ) : (
-              <motion.p
+            <motion.p
                 variants={itemVariants}
                 className="text-base sm:text-lg lg:text-xl text-gray-600 leading-relaxed max-w-lg"
               >
-                Transform your living space with S-Tech Interior's premium
-                furniture, modern lighting solutions, and elegant home decor in
-                Patna. Expert interior design services, quality products, and
-                contemporary designs for homes and offices.
+                We supply and install <a className="underline" href="/upvc-windows-patna/">uPVC sliding windows and doors</a>, <a className="underline" href="/aluminium-windows-patna/">aluminium windows and doors</a> and <a className="underline" href="/false-ceiling-patna/">false ceilings</a> for homes and shops in Patna. Share a photo and measurements for a quote.
               </motion.p>
-            )}
+            {isMobile && <MobileVideo />}
 
             <motion.div
               variants={itemVariants}
