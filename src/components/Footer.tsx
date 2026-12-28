@@ -106,6 +106,9 @@ const Footer: React.FC = () => {
           <div className="space-y-3 sm:space-y-4 text-center sm:text-left">
             <h4 className="text-base sm:text-lg font-semibold">Our Products</h4>
             <ul className="space-y-2">
+              <li><a className="text-gray-300 hover:text-blue-400 text-sm sm:text-base" href="/upvc-windows-patna/">uPVC Windows &amp; Doors in Patna</a></li>
+              <li><a className="text-gray-300 hover:text-blue-400 text-sm sm:text-base" href="/aluminium-windows-patna/">Aluminium Windows &amp; Doors in Patna</a></li>
+              <li><a className="text-gray-300 hover:text-blue-400 text-sm sm:text-base" href="/false-ceiling-patna/">False Ceiling Installation in Patna</a></li>
               <li>
                 <a
                   href="#"
